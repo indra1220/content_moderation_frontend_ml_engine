@@ -1,0 +1,11 @@
+transformers>=4.30.0
+opencv-python>=4.7.0
+openai-whisper>=20230314
+librosa>=0.10.0
+soundfile>=0.12.0
+moviepy>=1.0.3
+torch>=2.0.0(venv) PS D:\Civility_ai\backend> python manage.py makemigrations                                                          
+D:\Civility_ai\venv\lib\site-packages\django\core\management\commands\makemigrations.py:161: RuntimeWarning: Got an error checking a consistent migration history performed for database connection 'default': (1045, "Access denied for user 'root'@'localhost' (using password: YES)")
+  warnings.warn(
+No changes detected
+Pillow>=9.0.0
